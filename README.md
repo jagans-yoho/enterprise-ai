@@ -17,7 +17,6 @@ A containerized, multi-tenant FastAPI platform combining **Hybrid RAG** (real PD
 C:\enterprise-ai\
 ├── config/
 ├── docs/
-│   └── aws_runbook.md          # AWS deployment runbook (EC2, IAM, CloudWatch)
 ├── sample_docs/                # Local test PDFs (tenant_a_sla_policy.pdf, etc.)
 ├── src/
 │   ├── api/
